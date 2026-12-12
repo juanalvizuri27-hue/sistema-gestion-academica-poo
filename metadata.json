@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Gestión Académica",
+  "description": "Panel administrativo modular para la gestión académica de estudiantes, docentes, cursos, matrículas, calificaciones y reportes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
